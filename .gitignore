@@ -23,3 +23,7 @@ __pycache__/
 *.log
 .env
 .env.*
+
+# Local Python dependency bootstrap
+/.bootstrap/
+/.pylibs/

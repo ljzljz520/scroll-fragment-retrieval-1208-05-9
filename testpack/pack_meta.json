@@ -1,0 +1,29 @@
+{
+  "model_version": "frozen-match-1.0",
+  "seed": 20261209,
+  "n_scrolls": 300,
+  "n_crops": 2400,
+  "n_local_per_crop": 500,
+  "n_corpus_features": 1200000,
+  "ivf_lists": 2048,
+  "tied_pairs": [
+    [
+      142,
+      143
+    ],
+    [
+      710,
+      711
+    ]
+  ],
+  "reattribution_moves": [
+    {
+      "from": 17,
+      "to": 88
+    },
+    {
+      "from": 88,
+      "to": 17
+    }
+  ]
+}
